@@ -1,0 +1,543 @@
+CRITICAL - 2024-12-02 17:45:13 --> ArgumentCountError: Too few arguments to function App\Controllers\Trabajador::editar(), 0 passed in C:\xampp\htdocs\pos\system\CodeIgniter.php on line 933 and exactly 1 expected
+[Method: GET, Route: trabajador/editartrabajador]
+in APPPATH\Controllers\Trabajador.php on line 77.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->editar()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-02 22:39:13 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "(:num)"
+[Method: GET, Route: trabajador/editartrabajador/%28:num%29]
+in SYSTEMPATH\Router\Router.php on line 737.
+ 1 SYSTEMPATH\Router\Router.php(204): CodeIgniter\Router\Router->checkDisallowedChars('trabajador/editartrabajador/(:num)')
+ 2 SYSTEMPATH\CodeIgniter.php(834): CodeIgniter\Router\Router->handle('trabajador/editartrabajador/(:num)')
+ 3 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-12-02 22:39:49 --> mysqli_sql_exception: Unknown column 'id' in 'where clause' in C:\xampp\htdocs\pos\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\xampp\htdocs\pos\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\xampp\htdocs\pos\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\xampp\htdocs\pos\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\xampp\htdocs\pos\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\pos\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\pos\system\BaseModel.php(714): CodeIgniter\Model->doFirst()
+#6 C:\xampp\htdocs\pos\app\Controllers\Trabajador.php(80): CodeIgniter\BaseModel->first()
+#7 C:\xampp\htdocs\pos\system\CodeIgniter.php(933): App\Controllers\Trabajador->editar('$1')
+#8 C:\xampp\htdocs\pos\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+#9 C:\xampp\htdocs\pos\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\pos\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\pos\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\pos\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+CRITICAL - 2024-12-02 22:39:49 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'id' in 'where clause'
+[Method: GET, Route: trabajador/editartrabajador]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `trabajador`
+WHERE `id` = :id:
+ LIMIT 1', [...], false)
+ 2 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(714): CodeIgniter\Model->doFirst()
+ 4 APPPATH\Controllers\Trabajador.php(80): CodeIgniter\BaseModel->first()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->editar('$1')
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-02 22:39:49 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `trabajador`
+WHERE `id` = \'$1\'
+ LIMIT 1')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `trabajador`
+WHERE `id` = \'$1\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `trabajador`
+WHERE `id` = :id:
+ LIMIT 1', [...], false)
+ 4 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(714): CodeIgniter\Model->doFirst()
+ 6 APPPATH\Controllers\Trabajador.php(80): CodeIgniter\BaseModel->first()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->editar('$1')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-02 22:39:49 --> [Caused by] mysqli_sql_exception: Unknown column 'id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `trabajador`
+WHERE `id` = \'$1\'
+ LIMIT 1', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `trabajador`
+WHERE `id` = \'$1\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `trabajador`
+WHERE `id` = \'$1\'
+ LIMIT 1')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `trabajador`
+WHERE `id` = :id:
+ LIMIT 1', [...], false)
+ 5 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(714): CodeIgniter\Model->doFirst()
+ 7 APPPATH\Controllers\Trabajador.php(80): CodeIgniter\BaseModel->first()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->editar('$1')
+ 9 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+10 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-12-02 22:42:02 --> mysqli_sql_exception: Duplicate entry '10107426-9' for key 'tra_rut_UNIQUE' in C:\xampp\htdocs\pos\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\xampp\htdocs\pos\system\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `tr...', 0)
+#1 C:\xampp\htdocs\pos\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tr...')
+#2 C:\xampp\htdocs\pos\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tr...')
+#3 C:\xampp\htdocs\pos\system\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tr...', Array, false)
+#4 C:\xampp\htdocs\pos\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\xampp\htdocs\pos\system\BaseModel.php(840): CodeIgniter\Model->doInsert(Array)
+#6 C:\xampp\htdocs\pos\system\Model.php(802): CodeIgniter\BaseModel->insert(Array, false)
+#7 C:\xampp\htdocs\pos\system\BaseModel.php(751): CodeIgniter\Model->insert(Array, false)
+#8 C:\xampp\htdocs\pos\app\Controllers\Trabajador.php(63): CodeIgniter\BaseModel->save(Array)
+#9 C:\xampp\htdocs\pos\system\CodeIgniter.php(933): App\Controllers\Trabajador->insertar()
+#10 C:\xampp\htdocs\pos\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+#11 C:\xampp\htdocs\pos\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 C:\xampp\htdocs\pos\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#13 C:\xampp\htdocs\pos\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 C:\xampp\htdocs\pos\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 {main}
+CRITICAL - 2024-12-02 22:42:02 --> CodeIgniter\Database\Exceptions\DatabaseException: Duplicate entry '10107426-9' for key 'tra_rut_UNIQUE'
+[Method: POST, Route: trabajador/insertar]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `trabajador` (`tra_rut`, `tra_nombre`, `tra_apellido`, `tra_direccion`, `tra_telefono`, `tra_fecha_nacimiento`, `tra_cargo`, `tra_correo`, `CIUDAD_id_ciudad`) VALUES (:tra_rut:, :tra_nombre:, :tra_apellido:, :tra_direccion:, :tra_telefono:, :tra_fecha_nacimiento:, :tra_cargo:, :tra_correo:, :CIUDAD_id_ciudad:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(840): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(802): CodeIgniter\BaseModel->insert([...], false)
+ 5 SYSTEMPATH\BaseModel.php(751): CodeIgniter\Model->insert([...], false)
+ 6 APPPATH\Controllers\Trabajador.php(63): CodeIgniter\BaseModel->save([...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->insertar()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-02 22:42:02 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Duplicate entry '10107426-9' for key 'tra_rut_UNIQUE'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `trabajador` (`tra_rut`, `tra_nombre`, `tra_apellido`, `tra_direccion`, `tra_telefono`, `tra_fecha_nacimiento`, `tra_cargo`, `tra_correo`, `CIUDAD_id_ciudad`) VALUES (\'10107426-9\', \'carmen\', \'hernandez\', \'pisagua\', \'934309463\', \'1996-02-13\', \'2\', \'carmenhernandez@gmail.com\', \'187\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `trabajador` (`tra_rut`, `tra_nombre`, `tra_apellido`, `tra_direccion`, `tra_telefono`, `tra_fecha_nacimiento`, `tra_cargo`, `tra_correo`, `CIUDAD_id_ciudad`) VALUES (\'10107426-9\', \'carmen\', \'hernandez\', \'pisagua\', \'934309463\', \'1996-02-13\', \'2\', \'carmenhernandez@gmail.com\', \'187\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `trabajador` (`tra_rut`, `tra_nombre`, `tra_apellido`, `tra_direccion`, `tra_telefono`, `tra_fecha_nacimiento`, `tra_cargo`, `tra_correo`, `CIUDAD_id_ciudad`) VALUES (:tra_rut:, :tra_nombre:, :tra_apellido:, :tra_direccion:, :tra_telefono:, :tra_fecha_nacimiento:, :tra_cargo:, :tra_correo:, :CIUDAD_id_ciudad:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(840): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(802): CodeIgniter\BaseModel->insert([...], false)
+ 7 SYSTEMPATH\BaseModel.php(751): CodeIgniter\Model->insert([...], false)
+ 8 APPPATH\Controllers\Trabajador.php(63): CodeIgniter\BaseModel->save([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->insertar()
+10 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+11 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-02 22:42:02 --> [Caused by] mysqli_sql_exception: Duplicate entry '10107426-9' for key 'tra_rut_UNIQUE'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `trabajador` (`tra_rut`, `tra_nombre`, `tra_apellido`, `tra_direccion`, `tra_telefono`, `tra_fecha_nacimiento`, `tra_cargo`, `tra_correo`, `CIUDAD_id_ciudad`) VALUES (\'10107426-9\', \'carmen\', \'hernandez\', \'pisagua\', \'934309463\', \'1996-02-13\', \'2\', \'carmenhernandez@gmail.com\', \'187\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `trabajador` (`tra_rut`, `tra_nombre`, `tra_apellido`, `tra_direccion`, `tra_telefono`, `tra_fecha_nacimiento`, `tra_cargo`, `tra_correo`, `CIUDAD_id_ciudad`) VALUES (\'10107426-9\', \'carmen\', \'hernandez\', \'pisagua\', \'934309463\', \'1996-02-13\', \'2\', \'carmenhernandez@gmail.com\', \'187\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `trabajador` (`tra_rut`, `tra_nombre`, `tra_apellido`, `tra_direccion`, `tra_telefono`, `tra_fecha_nacimiento`, `tra_cargo`, `tra_correo`, `CIUDAD_id_ciudad`) VALUES (\'10107426-9\', \'carmen\', \'hernandez\', \'pisagua\', \'934309463\', \'1996-02-13\', \'2\', \'carmenhernandez@gmail.com\', \'187\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `trabajador` (`tra_rut`, `tra_nombre`, `tra_apellido`, `tra_direccion`, `tra_telefono`, `tra_fecha_nacimiento`, `tra_cargo`, `tra_correo`, `CIUDAD_id_ciudad`) VALUES (:tra_rut:, :tra_nombre:, :tra_apellido:, :tra_direccion:, :tra_telefono:, :tra_fecha_nacimiento:, :tra_cargo:, :tra_correo:, :CIUDAD_id_ciudad:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(840): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(802): CodeIgniter\BaseModel->insert([...], false)
+ 8 SYSTEMPATH\BaseModel.php(751): CodeIgniter\Model->insert([...], false)
+ 9 APPPATH\Controllers\Trabajador.php(63): CodeIgniter\BaseModel->save([...])
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->insertar()
+11 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+12 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-02 22:59:15 --> ErrorException: Undefined variable $trabajadoreditar
+[Method: GET, Route: trabajador/editartrabajador/59]
+in APPPATH\Views\trabajador\editartrabajador.php on line 13.
+ 1 APPPATH\Views\trabajador\editartrabajador.php(13): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $trabajadoreditar', 'C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\editartrabajador.php', 13)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\editartrabajador.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('trabajador/editartrabajador', [...], true)
+ 5 APPPATH\Controllers\Trabajador.php(85): view('trabajador/editartrabajador', [...], [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->editar('59')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-02 23:02:50 --> ErrorException: Undefined variable $trabajadoreditar
+[Method: GET, Route: trabajador/editartrabajador/59]
+in APPPATH\Views\trabajador\editartrabajador.php on line 13.
+ 1 APPPATH\Views\trabajador\editartrabajador.php(13): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $trabajadoreditar', 'C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\editartrabajador.php', 13)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\editartrabajador.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('trabajador/editartrabajador', [...], true)
+ 5 APPPATH\Controllers\Trabajador.php(85): view('trabajador/editartrabajador', [...], [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->editar('59')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-02 23:33:32 --> ErrorException: Undefined variable $producto
+[Method: GET, Route: producto/editarproducto/12]
+in APPPATH\Views\producto\editarproducto.php on line 37.
+ 1 APPPATH\Views\producto\editarproducto.php(37): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $producto', 'C:\\xampp\\htdocs\\pos\\app\\Views\\producto\\editarproducto.php', 37)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\producto\\editarproducto.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('producto/editarproducto', [], true)
+ 5 APPPATH\Controllers\Producto.php(114): view('producto/editarproducto', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Producto->editar('12')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Producto))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-12-02 23:37:41 --> mysqli_sql_exception: Column 'BODEGA_id_bodega' cannot be null in C:\xampp\htdocs\pos\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\xampp\htdocs\pos\system\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `pr...', 0)
+#1 C:\xampp\htdocs\pos\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pr...')
+#2 C:\xampp\htdocs\pos\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pr...')
+#3 C:\xampp\htdocs\pos\system\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pr...', Array, false)
+#4 C:\xampp\htdocs\pos\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\xampp\htdocs\pos\system\BaseModel.php(840): CodeIgniter\Model->doInsert(Array)
+#6 C:\xampp\htdocs\pos\system\Model.php(802): CodeIgniter\BaseModel->insert(Array, false)
+#7 C:\xampp\htdocs\pos\system\BaseModel.php(751): CodeIgniter\Model->insert(Array, false)
+#8 C:\xampp\htdocs\pos\app\Controllers\Producto.php(85): CodeIgniter\BaseModel->save(Array)
+#9 C:\xampp\htdocs\pos\system\CodeIgniter.php(933): App\Controllers\Producto->insertar()
+#10 C:\xampp\htdocs\pos\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Producto))
+#11 C:\xampp\htdocs\pos\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 C:\xampp\htdocs\pos\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#13 C:\xampp\htdocs\pos\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 C:\xampp\htdocs\pos\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 {main}
+CRITICAL - 2024-12-02 23:37:41 --> CodeIgniter\Database\Exceptions\DatabaseException: Column 'BODEGA_id_bodega' cannot be null
+[Method: POST, Route: producto/insertar]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `producto` (`pro_nombre`, `pro_precio`, `pro_cantidad`, `pro_stock`, `pro_descripcion`, `TIPO_PRODUCTO_id_tipo_producto`, `BODEGA_id_bodega`) VALUES (:pro_nombre:, :pro_precio:, :pro_cantidad:, :pro_stock:, :pro_descripcion:, :TIPO_PRODUCTO_id_tipo_producto:, :BODEGA_id_bodega:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(840): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(802): CodeIgniter\BaseModel->insert([...], false)
+ 5 SYSTEMPATH\BaseModel.php(751): CodeIgniter\Model->insert([...], false)
+ 6 APPPATH\Controllers\Producto.php(85): CodeIgniter\BaseModel->save([...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Producto->insertar()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Producto))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-02 23:37:41 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Column 'BODEGA_id_bodega' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `producto` (`pro_nombre`, `pro_precio`, `pro_cantidad`, `pro_stock`, `pro_descripcion`, `TIPO_PRODUCTO_id_tipo_producto`, `BODEGA_id_bodega`) VALUES (\'leche\', \'1000\', \'5\', \'5\', \'leche blanca de vaca contenta\', \'1\', NULL)')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `producto` (`pro_nombre`, `pro_precio`, `pro_cantidad`, `pro_stock`, `pro_descripcion`, `TIPO_PRODUCTO_id_tipo_producto`, `BODEGA_id_bodega`) VALUES (\'leche\', \'1000\', \'5\', \'5\', \'leche blanca de vaca contenta\', \'1\', NULL)')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `producto` (`pro_nombre`, `pro_precio`, `pro_cantidad`, `pro_stock`, `pro_descripcion`, `TIPO_PRODUCTO_id_tipo_producto`, `BODEGA_id_bodega`) VALUES (:pro_nombre:, :pro_precio:, :pro_cantidad:, :pro_stock:, :pro_descripcion:, :TIPO_PRODUCTO_id_tipo_producto:, :BODEGA_id_bodega:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(840): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(802): CodeIgniter\BaseModel->insert([...], false)
+ 7 SYSTEMPATH\BaseModel.php(751): CodeIgniter\Model->insert([...], false)
+ 8 APPPATH\Controllers\Producto.php(85): CodeIgniter\BaseModel->save([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Producto->insertar()
+10 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Producto))
+11 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-02 23:37:41 --> [Caused by] mysqli_sql_exception: Column 'BODEGA_id_bodega' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `producto` (`pro_nombre`, `pro_precio`, `pro_cantidad`, `pro_stock`, `pro_descripcion`, `TIPO_PRODUCTO_id_tipo_producto`, `BODEGA_id_bodega`) VALUES (\'leche\', \'1000\', \'5\', \'5\', \'leche blanca de vaca contenta\', \'1\', NULL)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `producto` (`pro_nombre`, `pro_precio`, `pro_cantidad`, `pro_stock`, `pro_descripcion`, `TIPO_PRODUCTO_id_tipo_producto`, `BODEGA_id_bodega`) VALUES (\'leche\', \'1000\', \'5\', \'5\', \'leche blanca de vaca contenta\', \'1\', NULL)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `producto` (`pro_nombre`, `pro_precio`, `pro_cantidad`, `pro_stock`, `pro_descripcion`, `TIPO_PRODUCTO_id_tipo_producto`, `BODEGA_id_bodega`) VALUES (\'leche\', \'1000\', \'5\', \'5\', \'leche blanca de vaca contenta\', \'1\', NULL)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `producto` (`pro_nombre`, `pro_precio`, `pro_cantidad`, `pro_stock`, `pro_descripcion`, `TIPO_PRODUCTO_id_tipo_producto`, `BODEGA_id_bodega`) VALUES (:pro_nombre:, :pro_precio:, :pro_cantidad:, :pro_stock:, :pro_descripcion:, :TIPO_PRODUCTO_id_tipo_producto:, :BODEGA_id_bodega:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(840): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(802): CodeIgniter\BaseModel->insert([...], false)
+ 8 SYSTEMPATH\BaseModel.php(751): CodeIgniter\Model->insert([...], false)
+ 9 APPPATH\Controllers\Producto.php(85): CodeIgniter\BaseModel->save([...])
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Producto->insertar()
+11 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Producto))
+12 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-12-02 23:38:04 --> mysqli_sql_exception: Duplicate entry 'jeje@gmail.com' for key 'tra_correo_UNIQUE' in C:\xampp\htdocs\pos\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\xampp\htdocs\pos\system\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `tr...', 0)
+#1 C:\xampp\htdocs\pos\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tr...')
+#2 C:\xampp\htdocs\pos\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tr...')
+#3 C:\xampp\htdocs\pos\system\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tr...', Array, false)
+#4 C:\xampp\htdocs\pos\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\xampp\htdocs\pos\system\BaseModel.php(840): CodeIgniter\Model->doInsert(Array)
+#6 C:\xampp\htdocs\pos\system\Model.php(802): CodeIgniter\BaseModel->insert(Array, false)
+#7 C:\xampp\htdocs\pos\system\BaseModel.php(751): CodeIgniter\Model->insert(Array, false)
+#8 C:\xampp\htdocs\pos\app\Controllers\Trabajador.php(63): CodeIgniter\BaseModel->save(Array)
+#9 C:\xampp\htdocs\pos\system\CodeIgniter.php(933): App\Controllers\Trabajador->insertar()
+#10 C:\xampp\htdocs\pos\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+#11 C:\xampp\htdocs\pos\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 C:\xampp\htdocs\pos\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#13 C:\xampp\htdocs\pos\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 C:\xampp\htdocs\pos\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 {main}
+CRITICAL - 2024-12-02 23:38:04 --> CodeIgniter\Database\Exceptions\DatabaseException: Duplicate entry 'jeje@gmail.com' for key 'tra_correo_UNIQUE'
+[Method: POST, Route: trabajador/insertar]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `trabajador` (`tra_rut`, `tra_nombre`, `tra_apellido`, `tra_direccion`, `tra_telefono`, `tra_fecha_nacimiento`, `tra_cargo`, `tra_correo`, `CIUDAD_id_ciudad`) VALUES (:tra_rut:, :tra_nombre:, :tra_apellido:, :tra_direccion:, :tra_telefono:, :tra_fecha_nacimiento:, :tra_cargo:, :tra_correo:, :CIUDAD_id_ciudad:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(840): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(802): CodeIgniter\BaseModel->insert([...], false)
+ 5 SYSTEMPATH\BaseModel.php(751): CodeIgniter\Model->insert([...], false)
+ 6 APPPATH\Controllers\Trabajador.php(63): CodeIgniter\BaseModel->save([...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->insertar()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-02 23:38:04 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Duplicate entry 'jeje@gmail.com' for key 'tra_correo_UNIQUE'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `trabajador` (`tra_rut`, `tra_nombre`, `tra_apellido`, `tra_direccion`, `tra_telefono`, `tra_fecha_nacimiento`, `tra_cargo`, `tra_correo`, `CIUDAD_id_ciudad`) VALUES (\'84785147-4\', \'thomas\', \'garnica\', \'cabildojajajaj\', \'654123987\', \'2024-12-12\', \'1\', \'jeje@gmail.com\', \'673\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `trabajador` (`tra_rut`, `tra_nombre`, `tra_apellido`, `tra_direccion`, `tra_telefono`, `tra_fecha_nacimiento`, `tra_cargo`, `tra_correo`, `CIUDAD_id_ciudad`) VALUES (\'84785147-4\', \'thomas\', \'garnica\', \'cabildojajajaj\', \'654123987\', \'2024-12-12\', \'1\', \'jeje@gmail.com\', \'673\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `trabajador` (`tra_rut`, `tra_nombre`, `tra_apellido`, `tra_direccion`, `tra_telefono`, `tra_fecha_nacimiento`, `tra_cargo`, `tra_correo`, `CIUDAD_id_ciudad`) VALUES (:tra_rut:, :tra_nombre:, :tra_apellido:, :tra_direccion:, :tra_telefono:, :tra_fecha_nacimiento:, :tra_cargo:, :tra_correo:, :CIUDAD_id_ciudad:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(840): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(802): CodeIgniter\BaseModel->insert([...], false)
+ 7 SYSTEMPATH\BaseModel.php(751): CodeIgniter\Model->insert([...], false)
+ 8 APPPATH\Controllers\Trabajador.php(63): CodeIgniter\BaseModel->save([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->insertar()
+10 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+11 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-02 23:38:04 --> [Caused by] mysqli_sql_exception: Duplicate entry 'jeje@gmail.com' for key 'tra_correo_UNIQUE'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `trabajador` (`tra_rut`, `tra_nombre`, `tra_apellido`, `tra_direccion`, `tra_telefono`, `tra_fecha_nacimiento`, `tra_cargo`, `tra_correo`, `CIUDAD_id_ciudad`) VALUES (\'84785147-4\', \'thomas\', \'garnica\', \'cabildojajajaj\', \'654123987\', \'2024-12-12\', \'1\', \'jeje@gmail.com\', \'673\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `trabajador` (`tra_rut`, `tra_nombre`, `tra_apellido`, `tra_direccion`, `tra_telefono`, `tra_fecha_nacimiento`, `tra_cargo`, `tra_correo`, `CIUDAD_id_ciudad`) VALUES (\'84785147-4\', \'thomas\', \'garnica\', \'cabildojajajaj\', \'654123987\', \'2024-12-12\', \'1\', \'jeje@gmail.com\', \'673\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `trabajador` (`tra_rut`, `tra_nombre`, `tra_apellido`, `tra_direccion`, `tra_telefono`, `tra_fecha_nacimiento`, `tra_cargo`, `tra_correo`, `CIUDAD_id_ciudad`) VALUES (\'84785147-4\', \'thomas\', \'garnica\', \'cabildojajajaj\', \'654123987\', \'2024-12-12\', \'1\', \'jeje@gmail.com\', \'673\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `trabajador` (`tra_rut`, `tra_nombre`, `tra_apellido`, `tra_direccion`, `tra_telefono`, `tra_fecha_nacimiento`, `tra_cargo`, `tra_correo`, `CIUDAD_id_ciudad`) VALUES (:tra_rut:, :tra_nombre:, :tra_apellido:, :tra_direccion:, :tra_telefono:, :tra_fecha_nacimiento:, :tra_cargo:, :tra_correo:, :CIUDAD_id_ciudad:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(840): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(802): CodeIgniter\BaseModel->insert([...], false)
+ 8 SYSTEMPATH\BaseModel.php(751): CodeIgniter\Model->insert([...], false)
+ 9 APPPATH\Controllers\Trabajador.php(63): CodeIgniter\BaseModel->save([...])
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->insertar()
+11 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+12 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-12-02 23:39:11 --> mysqli_sql_exception: Duplicate entry 'jeje@gmail.com' for key 'tra_correo_UNIQUE' in C:\xampp\htdocs\pos\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\xampp\htdocs\pos\system\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `tr...', 0)
+#1 C:\xampp\htdocs\pos\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tr...')
+#2 C:\xampp\htdocs\pos\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tr...')
+#3 C:\xampp\htdocs\pos\system\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tr...', Array, false)
+#4 C:\xampp\htdocs\pos\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\xampp\htdocs\pos\system\BaseModel.php(840): CodeIgniter\Model->doInsert(Array)
+#6 C:\xampp\htdocs\pos\system\Model.php(802): CodeIgniter\BaseModel->insert(Array, false)
+#7 C:\xampp\htdocs\pos\system\BaseModel.php(751): CodeIgniter\Model->insert(Array, false)
+#8 C:\xampp\htdocs\pos\app\Controllers\Trabajador.php(63): CodeIgniter\BaseModel->save(Array)
+#9 C:\xampp\htdocs\pos\system\CodeIgniter.php(933): App\Controllers\Trabajador->insertar()
+#10 C:\xampp\htdocs\pos\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+#11 C:\xampp\htdocs\pos\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 C:\xampp\htdocs\pos\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#13 C:\xampp\htdocs\pos\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 C:\xampp\htdocs\pos\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 {main}
+CRITICAL - 2024-12-02 23:39:11 --> CodeIgniter\Database\Exceptions\DatabaseException: Duplicate entry 'jeje@gmail.com' for key 'tra_correo_UNIQUE'
+[Method: POST, Route: trabajador/insertar]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `trabajador` (`tra_rut`, `tra_nombre`, `tra_apellido`, `tra_direccion`, `tra_telefono`, `tra_fecha_nacimiento`, `tra_cargo`, `tra_correo`, `CIUDAD_id_ciudad`) VALUES (:tra_rut:, :tra_nombre:, :tra_apellido:, :tra_direccion:, :tra_telefono:, :tra_fecha_nacimiento:, :tra_cargo:, :tra_correo:, :CIUDAD_id_ciudad:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(840): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(802): CodeIgniter\BaseModel->insert([...], false)
+ 5 SYSTEMPATH\BaseModel.php(751): CodeIgniter\Model->insert([...], false)
+ 6 APPPATH\Controllers\Trabajador.php(63): CodeIgniter\BaseModel->save([...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->insertar()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-02 23:39:11 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Duplicate entry 'jeje@gmail.com' for key 'tra_correo_UNIQUE'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `trabajador` (`tra_rut`, `tra_nombre`, `tra_apellido`, `tra_direccion`, `tra_telefono`, `tra_fecha_nacimiento`, `tra_cargo`, `tra_correo`, `CIUDAD_id_ciudad`) VALUES (\'84785147-4\', \'thomas\', \'garnica\', \'cabildo\', \'654123987\', \'2024-12-14\', \'1\', \'jeje@gmail.com\', \'673\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `trabajador` (`tra_rut`, `tra_nombre`, `tra_apellido`, `tra_direccion`, `tra_telefono`, `tra_fecha_nacimiento`, `tra_cargo`, `tra_correo`, `CIUDAD_id_ciudad`) VALUES (\'84785147-4\', \'thomas\', \'garnica\', \'cabildo\', \'654123987\', \'2024-12-14\', \'1\', \'jeje@gmail.com\', \'673\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `trabajador` (`tra_rut`, `tra_nombre`, `tra_apellido`, `tra_direccion`, `tra_telefono`, `tra_fecha_nacimiento`, `tra_cargo`, `tra_correo`, `CIUDAD_id_ciudad`) VALUES (:tra_rut:, :tra_nombre:, :tra_apellido:, :tra_direccion:, :tra_telefono:, :tra_fecha_nacimiento:, :tra_cargo:, :tra_correo:, :CIUDAD_id_ciudad:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(840): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(802): CodeIgniter\BaseModel->insert([...], false)
+ 7 SYSTEMPATH\BaseModel.php(751): CodeIgniter\Model->insert([...], false)
+ 8 APPPATH\Controllers\Trabajador.php(63): CodeIgniter\BaseModel->save([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->insertar()
+10 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+11 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-02 23:39:11 --> [Caused by] mysqli_sql_exception: Duplicate entry 'jeje@gmail.com' for key 'tra_correo_UNIQUE'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `trabajador` (`tra_rut`, `tra_nombre`, `tra_apellido`, `tra_direccion`, `tra_telefono`, `tra_fecha_nacimiento`, `tra_cargo`, `tra_correo`, `CIUDAD_id_ciudad`) VALUES (\'84785147-4\', \'thomas\', \'garnica\', \'cabildo\', \'654123987\', \'2024-12-14\', \'1\', \'jeje@gmail.com\', \'673\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `trabajador` (`tra_rut`, `tra_nombre`, `tra_apellido`, `tra_direccion`, `tra_telefono`, `tra_fecha_nacimiento`, `tra_cargo`, `tra_correo`, `CIUDAD_id_ciudad`) VALUES (\'84785147-4\', \'thomas\', \'garnica\', \'cabildo\', \'654123987\', \'2024-12-14\', \'1\', \'jeje@gmail.com\', \'673\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `trabajador` (`tra_rut`, `tra_nombre`, `tra_apellido`, `tra_direccion`, `tra_telefono`, `tra_fecha_nacimiento`, `tra_cargo`, `tra_correo`, `CIUDAD_id_ciudad`) VALUES (\'84785147-4\', \'thomas\', \'garnica\', \'cabildo\', \'654123987\', \'2024-12-14\', \'1\', \'jeje@gmail.com\', \'673\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `trabajador` (`tra_rut`, `tra_nombre`, `tra_apellido`, `tra_direccion`, `tra_telefono`, `tra_fecha_nacimiento`, `tra_cargo`, `tra_correo`, `CIUDAD_id_ciudad`) VALUES (:tra_rut:, :tra_nombre:, :tra_apellido:, :tra_direccion:, :tra_telefono:, :tra_fecha_nacimiento:, :tra_cargo:, :tra_correo:, :CIUDAD_id_ciudad:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(840): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(802): CodeIgniter\BaseModel->insert([...], false)
+ 8 SYSTEMPATH\BaseModel.php(751): CodeIgniter\Model->insert([...], false)
+ 9 APPPATH\Controllers\Trabajador.php(63): CodeIgniter\BaseModel->save([...])
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->insertar()
+11 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+12 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-12-02 23:41:45 --> mysqli_sql_exception: Duplicate entry 'paulina@gmail.com' for key 'tra_correo_UNIQUE' in C:\xampp\htdocs\pos\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\xampp\htdocs\pos\system\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `tr...', 0)
+#1 C:\xampp\htdocs\pos\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tr...')
+#2 C:\xampp\htdocs\pos\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tr...')
+#3 C:\xampp\htdocs\pos\system\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tr...', Array, false)
+#4 C:\xampp\htdocs\pos\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\xampp\htdocs\pos\system\BaseModel.php(840): CodeIgniter\Model->doInsert(Array)
+#6 C:\xampp\htdocs\pos\system\Model.php(802): CodeIgniter\BaseModel->insert(Array, false)
+#7 C:\xampp\htdocs\pos\system\BaseModel.php(751): CodeIgniter\Model->insert(Array, false)
+#8 C:\xampp\htdocs\pos\app\Controllers\Trabajador.php(63): CodeIgniter\BaseModel->save(Array)
+#9 C:\xampp\htdocs\pos\system\CodeIgniter.php(933): App\Controllers\Trabajador->insertar()
+#10 C:\xampp\htdocs\pos\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+#11 C:\xampp\htdocs\pos\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 C:\xampp\htdocs\pos\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#13 C:\xampp\htdocs\pos\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 C:\xampp\htdocs\pos\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 {main}
+CRITICAL - 2024-12-02 23:41:45 --> CodeIgniter\Database\Exceptions\DatabaseException: Duplicate entry 'paulina@gmail.com' for key 'tra_correo_UNIQUE'
+[Method: POST, Route: trabajador/insertar]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `trabajador` (`tra_rut`, `tra_nombre`, `tra_apellido`, `tra_direccion`, `tra_telefono`, `tra_fecha_nacimiento`, `tra_cargo`, `tra_correo`, `CIUDAD_id_ciudad`) VALUES (:tra_rut:, :tra_nombre:, :tra_apellido:, :tra_direccion:, :tra_telefono:, :tra_fecha_nacimiento:, :tra_cargo:, :tra_correo:, :CIUDAD_id_ciudad:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(840): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(802): CodeIgniter\BaseModel->insert([...], false)
+ 5 SYSTEMPATH\BaseModel.php(751): CodeIgniter\Model->insert([...], false)
+ 6 APPPATH\Controllers\Trabajador.php(63): CodeIgniter\BaseModel->save([...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->insertar()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-02 23:41:45 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Duplicate entry 'paulina@gmail.com' for key 'tra_correo_UNIQUE'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `trabajador` (`tra_rut`, `tra_nombre`, `tra_apellido`, `tra_direccion`, `tra_telefono`, `tra_fecha_nacimiento`, `tra_cargo`, `tra_correo`, `CIUDAD_id_ciudad`) VALUES (\'19536676\', \'paulina\', \'tello\', \'cabildo\', \'654123987\', \'2024-12-01\', \'2\', \'paulina@gmail.com\', \'58\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `trabajador` (`tra_rut`, `tra_nombre`, `tra_apellido`, `tra_direccion`, `tra_telefono`, `tra_fecha_nacimiento`, `tra_cargo`, `tra_correo`, `CIUDAD_id_ciudad`) VALUES (\'19536676\', \'paulina\', \'tello\', \'cabildo\', \'654123987\', \'2024-12-01\', \'2\', \'paulina@gmail.com\', \'58\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `trabajador` (`tra_rut`, `tra_nombre`, `tra_apellido`, `tra_direccion`, `tra_telefono`, `tra_fecha_nacimiento`, `tra_cargo`, `tra_correo`, `CIUDAD_id_ciudad`) VALUES (:tra_rut:, :tra_nombre:, :tra_apellido:, :tra_direccion:, :tra_telefono:, :tra_fecha_nacimiento:, :tra_cargo:, :tra_correo:, :CIUDAD_id_ciudad:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(840): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(802): CodeIgniter\BaseModel->insert([...], false)
+ 7 SYSTEMPATH\BaseModel.php(751): CodeIgniter\Model->insert([...], false)
+ 8 APPPATH\Controllers\Trabajador.php(63): CodeIgniter\BaseModel->save([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->insertar()
+10 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+11 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-02 23:41:45 --> [Caused by] mysqli_sql_exception: Duplicate entry 'paulina@gmail.com' for key 'tra_correo_UNIQUE'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `trabajador` (`tra_rut`, `tra_nombre`, `tra_apellido`, `tra_direccion`, `tra_telefono`, `tra_fecha_nacimiento`, `tra_cargo`, `tra_correo`, `CIUDAD_id_ciudad`) VALUES (\'19536676\', \'paulina\', \'tello\', \'cabildo\', \'654123987\', \'2024-12-01\', \'2\', \'paulina@gmail.com\', \'58\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `trabajador` (`tra_rut`, `tra_nombre`, `tra_apellido`, `tra_direccion`, `tra_telefono`, `tra_fecha_nacimiento`, `tra_cargo`, `tra_correo`, `CIUDAD_id_ciudad`) VALUES (\'19536676\', \'paulina\', \'tello\', \'cabildo\', \'654123987\', \'2024-12-01\', \'2\', \'paulina@gmail.com\', \'58\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `trabajador` (`tra_rut`, `tra_nombre`, `tra_apellido`, `tra_direccion`, `tra_telefono`, `tra_fecha_nacimiento`, `tra_cargo`, `tra_correo`, `CIUDAD_id_ciudad`) VALUES (\'19536676\', \'paulina\', \'tello\', \'cabildo\', \'654123987\', \'2024-12-01\', \'2\', \'paulina@gmail.com\', \'58\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `trabajador` (`tra_rut`, `tra_nombre`, `tra_apellido`, `tra_direccion`, `tra_telefono`, `tra_fecha_nacimiento`, `tra_cargo`, `tra_correo`, `CIUDAD_id_ciudad`) VALUES (:tra_rut:, :tra_nombre:, :tra_apellido:, :tra_direccion:, :tra_telefono:, :tra_fecha_nacimiento:, :tra_cargo:, :tra_correo:, :CIUDAD_id_ciudad:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(840): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(802): CodeIgniter\BaseModel->insert([...], false)
+ 8 SYSTEMPATH\BaseModel.php(751): CodeIgniter\Model->insert([...], false)
+ 9 APPPATH\Controllers\Trabajador.php(63): CodeIgniter\BaseModel->save([...])
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->insertar()
+11 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+12 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-02 23:48:12 --> ErrorException: Undefined array key "ciu_nombre"
+[Method: GET, Route: trabajador/editartrabajador/12]
+in APPPATH\Views\trabajador\editartrabajador.php on line 66.
+ 1 APPPATH\Views\trabajador\editartrabajador.php(66): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "ciu_nombre"', 'C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\editartrabajador.php', 66)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\editartrabajador.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('trabajador/editartrabajador', [], true)
+ 5 APPPATH\Controllers\Trabajador.php(88): view('trabajador/editartrabajador', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->editar('12')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-02 23:48:20 --> ErrorException: Undefined array key "ciu_nombre"
+[Method: GET, Route: trabajador/editartrabajador/12]
+in APPPATH\Views\trabajador\editartrabajador.php on line 66.
+ 1 APPPATH\Views\trabajador\editartrabajador.php(66): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "ciu_nombre"', 'C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\editartrabajador.php', 66)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\editartrabajador.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('trabajador/editartrabajador', [], true)
+ 5 APPPATH\Controllers\Trabajador.php(88): view('trabajador/editartrabajador', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->editar('12')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-02 23:49:17 --> ErrorException: Undefined array key "ciu_nombre"
+[Method: GET, Route: trabajador/editartrabajador/12]
+in APPPATH\Views\trabajador\editartrabajador.php on line 66.
+ 1 APPPATH\Views\trabajador\editartrabajador.php(66): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "ciu_nombre"', 'C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\editartrabajador.php', 66)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\editartrabajador.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('trabajador/editartrabajador', [], true)
+ 5 APPPATH\Controllers\Trabajador.php(88): view('trabajador/editartrabajador', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->editar('12')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-02 23:50:33 --> ErrorException: Undefined array key "ciu_nombre"
+[Method: GET, Route: trabajador/editartrabajador/12]
+in APPPATH\Views\trabajador\editartrabajador.php on line 66.
+ 1 APPPATH\Views\trabajador\editartrabajador.php(66): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "ciu_nombre"', 'C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\editartrabajador.php', 66)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\editartrabajador.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('trabajador/editartrabajador', [], true)
+ 5 APPPATH\Controllers\Trabajador.php(88): view('trabajador/editartrabajador', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->editar('12')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-02 23:50:41 --> ErrorException: Undefined array key "ciu_nombre"
+[Method: GET, Route: trabajador/editartrabajador/12]
+in APPPATH\Views\trabajador\editartrabajador.php on line 66.
+ 1 APPPATH\Views\trabajador\editartrabajador.php(66): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "ciu_nombre"', 'C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\editartrabajador.php', 66)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\editartrabajador.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('trabajador/editartrabajador', [], true)
+ 5 APPPATH\Controllers\Trabajador.php(88): view('trabajador/editartrabajador', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->editar('12')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

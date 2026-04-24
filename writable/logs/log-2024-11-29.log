@@ -1,0 +1,227 @@
+CRITICAL - 2024-11-29 22:44:11 --> ErrorException: Undefined array key "nom_ciudad"
+[Method: GET, Route: listartrabajador]
+in APPPATH\Views\trabajador\listartrabajador.php on line 44.
+ 1 APPPATH\Views\trabajador\listartrabajador.php(44): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nom_ciudad"', 'C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\listartrabajador.php', 44)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\listartrabajador.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('trabajador/listartrabajador', [], true)
+ 5 APPPATH\Controllers\Trabajador.php(37): view('trabajador/listartrabajador', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->listar()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-29 23:18:04 --> ParseError: syntax error, unexpected token "->"
+[Method: GET, Route: modificartrabajador]
+in APPPATH\Controllers\Trabajador.php on line 25.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\pos\\app\\Controllers\\Trabajador.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Trabajador')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Trabajador')
+ 4 SYSTEMPATH\CodeIgniter.php(887): class_exists('\\App\\Controllers\\Trabajador', true)
+ 5 SYSTEMPATH\CodeIgniter.php(496): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-29 23:20:03 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: modificartrabajador]
+in APPPATH\Views\trabajador\modificartrabajador.php on line 39.
+ 1 APPPATH\Views\trabajador\modificartrabajador.php(39): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\modificartrabajador.php', 39)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\modificartrabajador.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('trabajador/modificartrabajador', [], true)
+ 5 APPPATH\Controllers\Trabajador.php(29): view('trabajador/modificartrabajador', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-29 23:20:34 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: modificartrabajador]
+in APPPATH\Views\trabajador\modificartrabajador.php on line 38.
+ 1 APPPATH\Views\trabajador\modificartrabajador.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\modificartrabajador.php', 38)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\modificartrabajador.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('trabajador/modificartrabajador', [], true)
+ 5 APPPATH\Controllers\Trabajador.php(29): view('trabajador/modificartrabajador', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-29 23:20:52 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: modificartrabajador]
+in APPPATH\Views\trabajador\modificartrabajador.php on line 38.
+ 1 APPPATH\Views\trabajador\modificartrabajador.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\modificartrabajador.php', 38)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\modificartrabajador.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('trabajador/modificartrabajador', [], true)
+ 5 APPPATH\Controllers\Trabajador.php(29): view('trabajador/modificartrabajador', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-29 23:20:53 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: modificartrabajador]
+in APPPATH\Views\trabajador\modificartrabajador.php on line 38.
+ 1 APPPATH\Views\trabajador\modificartrabajador.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\modificartrabajador.php', 38)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\modificartrabajador.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('trabajador/modificartrabajador', [], true)
+ 5 APPPATH\Controllers\Trabajador.php(29): view('trabajador/modificartrabajador', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-29 23:21:56 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: modificartrabajador]
+in APPPATH\Views\trabajador\modificartrabajador.php on line 38.
+ 1 APPPATH\Views\trabajador\modificartrabajador.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\modificartrabajador.php', 38)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\modificartrabajador.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('trabajador/modificartrabajador', [], true)
+ 5 APPPATH\Controllers\Trabajador.php(29): view('trabajador/modificartrabajador', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-29 23:22:29 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: modificartrabajador]
+in APPPATH\Views\trabajador\modificartrabajador.php on line 38.
+ 1 APPPATH\Views\trabajador\modificartrabajador.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\modificartrabajador.php', 38)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\modificartrabajador.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('trabajador/modificartrabajador', [], true)
+ 5 APPPATH\Controllers\Trabajador.php(29): view('trabajador/modificartrabajador', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-29 23:24:48 --> TypeError: CodeIgniter\Database\BaseBuilder::select(): Argument #2 ($escape) must be of type ?bool, string given, called in C:\xampp\htdocs\pos\system\Model.php on line 930
+[Method: GET, Route: modificartrabajador]
+in SYSTEMPATH\Database\BaseBuilder.php on line 398.
+ 1 SYSTEMPATH\Model.php(930): CodeIgniter\Database\BaseBuilder->select('tra_rut', 'tra_nombre', 'tra_apellido', 'ciu_nombre')
+ 2 APPPATH\Controllers\Trabajador.php(24): CodeIgniter\Model->__call('select', [...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->index()
+ 4 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+ 5 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-29 23:25:37 --> TypeError: CodeIgniter\Database\BaseBuilder::select(): Argument #2 ($escape) must be of type ?bool, string given, called in C:\xampp\htdocs\pos\system\Model.php on line 930
+[Method: GET, Route: modificartrabajador]
+in SYSTEMPATH\Database\BaseBuilder.php on line 398.
+ 1 SYSTEMPATH\Model.php(930): CodeIgniter\Database\BaseBuilder->select('tra_rut', 'tra_nombre', 'tra_apellido', 'ciu_nombre')
+ 2 APPPATH\Controllers\Trabajador.php(24): CodeIgniter\Model->__call('select', [...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->index()
+ 4 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+ 5 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-29 23:25:54 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: modificartrabajador]
+in APPPATH\Views\trabajador\modificartrabajador.php on line 38.
+ 1 APPPATH\Views\trabajador\modificartrabajador.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\modificartrabajador.php', 38)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\modificartrabajador.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('trabajador/modificartrabajador', [], true)
+ 5 APPPATH\Controllers\Trabajador.php(29): view('trabajador/modificartrabajador', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-29 23:28:26 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: modificartrabajador]
+in APPPATH\Views\trabajador\modificartrabajador.php on line 38.
+ 1 APPPATH\Views\trabajador\modificartrabajador.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\modificartrabajador.php', 38)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\modificartrabajador.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('trabajador/modificartrabajador', [], true)
+ 5 APPPATH\Controllers\Trabajador.php(29): view('trabajador/modificartrabajador', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-29 23:31:01 --> TypeError: CodeIgniter\Database\BaseBuilder::select(): Argument #2 ($escape) must be of type ?bool, string given, called in C:\xampp\htdocs\pos\system\Model.php on line 930
+[Method: GET, Route: modificartrabajador]
+in SYSTEMPATH\Database\BaseBuilder.php on line 398.
+ 1 SYSTEMPATH\Model.php(930): CodeIgniter\Database\BaseBuilder->select('tra_rut', 'tra_nombre', 'tra_apellido', 'tra_direccion', 'tra_telefono', 'tra_fecha_nacimiento', 'tra_correo', 'tra_cargo', 'ciu_nombre')
+ 2 APPPATH\Controllers\Trabajador.php(24): CodeIgniter\Model->__call('select', [...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->index()
+ 4 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+ 5 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-29 23:31:56 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: modificartrabajador]
+in APPPATH\Views\trabajador\modificartrabajador.php on line 38.
+ 1 APPPATH\Views\trabajador\modificartrabajador.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\modificartrabajador.php', 38)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\modificartrabajador.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('trabajador/modificartrabajador', [], true)
+ 5 APPPATH\Controllers\Trabajador.php(29): view('trabajador/modificartrabajador', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-29 23:36:13 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: modificartrabajador]
+in APPPATH\Views\trabajador\modificartrabajador.php on line 38.
+ 1 APPPATH\Views\trabajador\modificartrabajador.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\modificartrabajador.php', 38)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\modificartrabajador.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('trabajador/modificartrabajador', [], true)
+ 5 APPPATH\Controllers\Trabajador.php(29): view('trabajador/modificartrabajador', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-29 23:48:03 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: modificartrabajador]
+in APPPATH\Views\trabajador\modificartrabajador.php on line 38.
+ 1 APPPATH\Views\trabajador\modificartrabajador.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\modificartrabajador.php', 38)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\modificartrabajador.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('trabajador/modificartrabajador', [], true)
+ 5 APPPATH\Controllers\Trabajador.php(29): view('trabajador/modificartrabajador', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-29 23:59:41 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: modificartrabajador]
+in APPPATH\Views\trabajador\modificartrabajador.php on line 38.
+ 1 APPPATH\Views\trabajador\modificartrabajador.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\modificartrabajador.php', 38)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\trabajador\\modificartrabajador.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('trabajador/modificartrabajador', [], true)
+ 5 APPPATH\Controllers\Trabajador.php(29): view('trabajador/modificartrabajador', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Trabajador->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Trabajador))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

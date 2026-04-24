@@ -1,0 +1,386 @@
+CRITICAL - 2024-12-06 00:06:31 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "seccion/editarseccion.php"
+[Method: GET, Route: seccion/editarseccion/1]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('seccion/editarseccion.php')
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('seccion/editarseccion', [], true)
+ 3 APPPATH\Controllers\Seccion.php(68): view('seccion/editarseccion', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Seccion->editar('1')
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Seccion))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-06 00:09:05 --> ErrorException: Undefined array key "bod_nombre"
+[Method: GET, Route: seccion]
+in APPPATH\Views\seccion\modificarseccion.php on line 30.
+ 1 APPPATH\Views\seccion\modificarseccion.php(30): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "bod_nombre"', 'C:\\xampp\\htdocs\\pos\\app\\Views\\seccion\\modificarseccion.php', 30)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\seccion\\modificarseccion.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('seccion/modificarseccion', [], true)
+ 5 APPPATH\Controllers\Seccion.php(26): view('seccion/modificarseccion', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Seccion->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Seccion))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-06 00:10:19 --> ErrorException: Undefined array key "bod_nombre"
+[Method: GET, Route: seccion]
+in APPPATH\Views\seccion\modificarseccion.php on line 30.
+ 1 APPPATH\Views\seccion\modificarseccion.php(30): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "bod_nombre"', 'C:\\xampp\\htdocs\\pos\\app\\Views\\seccion\\modificarseccion.php', 30)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\seccion\\modificarseccion.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('seccion/modificarseccion', [], true)
+ 5 APPPATH\Controllers\Seccion.php(26): view('seccion/modificarseccion', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Seccion->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Seccion))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-06 00:10:23 --> ErrorException: Undefined array key "bod_nombre"
+[Method: GET, Route: seccion]
+in APPPATH\Views\seccion\modificarseccion.php on line 30.
+ 1 APPPATH\Views\seccion\modificarseccion.php(30): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "bod_nombre"', 'C:\\xampp\\htdocs\\pos\\app\\Views\\seccion\\modificarseccion.php', 30)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\seccion\\modificarseccion.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('seccion/modificarseccion', [], true)
+ 5 APPPATH\Controllers\Seccion.php(26): view('seccion/modificarseccion', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Seccion->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Seccion))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-06 00:17:15 --> ErrorException: Undefined array key "bod_nombre"
+[Method: GET, Route: seccion]
+in APPPATH\Views\seccion\modificarseccion.php on line 30.
+ 1 APPPATH\Views\seccion\modificarseccion.php(30): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "bod_nombre"', 'C:\\xampp\\htdocs\\pos\\app\\Views\\seccion\\modificarseccion.php', 30)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\seccion\\modificarseccion.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('seccion/modificarseccion', [], true)
+ 5 APPPATH\Controllers\Seccion.php(26): view('seccion/modificarseccion', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Seccion->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Seccion))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-06 00:19:18 --> ErrorException: Undefined variable $datosseccion
+[Method: GET, Route: seccion]
+in APPPATH\Views\seccion\modificarseccion.php on line 27.
+ 1 APPPATH\Views\seccion\modificarseccion.php(27): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $datosseccion', 'C:\\xampp\\htdocs\\pos\\app\\Views\\seccion\\modificarseccion.php', 27)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\seccion\\modificarseccion.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('seccion/modificarseccion', [], true)
+ 5 APPPATH\Controllers\Seccion.php(26): view('seccion/modificarseccion', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Seccion->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Seccion))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-06 00:19:52 --> ErrorException: Undefined array key "bod_nombre"
+[Method: GET, Route: seccion]
+in APPPATH\Views\seccion\modificarseccion.php on line 30.
+ 1 APPPATH\Views\seccion\modificarseccion.php(30): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "bod_nombre"', 'C:\\xampp\\htdocs\\pos\\app\\Views\\seccion\\modificarseccion.php', 30)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\seccion\\modificarseccion.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('seccion/modificarseccion', [], true)
+ 5 APPPATH\Controllers\Seccion.php(26): view('seccion/modificarseccion', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Seccion->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Seccion))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-06 00:23:25 --> ErrorException: Undefined array key "bod_nombre"
+[Method: GET, Route: seccion]
+in APPPATH\Views\seccion\modificarseccion.php on line 31.
+ 1 APPPATH\Views\seccion\modificarseccion.php(31): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "bod_nombre"', 'C:\\xampp\\htdocs\\pos\\app\\Views\\seccion\\modificarseccion.php', 31)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\seccion\\modificarseccion.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('seccion/modificarseccion', [], true)
+ 5 APPPATH\Controllers\Seccion.php(26): view('seccion/modificarseccion', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Seccion->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Seccion))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-06 00:25:15 --> ErrorException: Undefined array key "bod_nombre"
+[Method: GET, Route: seccion]
+in APPPATH\Views\seccion\modificarseccion.php on line 23.
+ 1 APPPATH\Views\seccion\modificarseccion.php(23): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "bod_nombre"', 'C:\\xampp\\htdocs\\pos\\app\\Views\\seccion\\modificarseccion.php', 23)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\seccion\\modificarseccion.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('seccion/modificarseccion', [], true)
+ 5 APPPATH\Controllers\Seccion.php(26): view('seccion/modificarseccion', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Seccion->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Seccion))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-06 00:25:45 --> ErrorException: Undefined variable $modificarseccion
+[Method: GET, Route: seccion]
+in APPPATH\Views\seccion\modificarseccion.php on line 27.
+ 1 APPPATH\Views\seccion\modificarseccion.php(27): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $modificarseccion', 'C:\\xampp\\htdocs\\pos\\app\\Views\\seccion\\modificarseccion.php', 27)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\seccion\\modificarseccion.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('seccion/modificarseccion', [], true)
+ 5 APPPATH\Controllers\Seccion.php(26): view('seccion/modificarseccion', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Seccion->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Seccion))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-06 00:31:08 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "seccion/editarseccion.php"
+[Method: GET, Route: seccion/editarseccion/1]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('seccion/editarseccion.php')
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('seccion/editarseccion', [], true)
+ 3 APPPATH\Controllers\Seccion.php(70): view('seccion/editarseccion', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Seccion->editar('1')
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Seccion))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-06 00:33:12 --> ErrorException: Undefined variable $editarseccion
+[Method: GET, Route: seccion/editarseccion/1]
+in APPPATH\Views\seccion\editarseccion.php on line 7.
+ 1 APPPATH\Views\seccion\editarseccion.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $editarseccion', 'C:\\xampp\\htdocs\\pos\\app\\Views\\seccion\\editarseccion.php', 7)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\seccion\\editarseccion.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('seccion/editarseccion', [], true)
+ 5 APPPATH\Controllers\Seccion.php(70): view('seccion/editarseccion', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Seccion->editar('1')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Seccion))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-06 00:33:38 --> ErrorException: Undefined variable $datosseccion
+[Method: GET, Route: seccion/editarseccion/1]
+in APPPATH\Views\seccion\editarseccion.php on line 7.
+ 1 APPPATH\Views\seccion\editarseccion.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $datosseccion', 'C:\\xampp\\htdocs\\pos\\app\\Views\\seccion\\editarseccion.php', 7)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\seccion\\editarseccion.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('seccion/editarseccion', [], true)
+ 5 APPPATH\Controllers\Seccion.php(70): view('seccion/editarseccion', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Seccion->editar('1')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Seccion))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-06 00:34:44 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: seccion/editarseccion/1]
+in APPPATH\Views\seccion\editarseccion.php on line 7.
+ 1 APPPATH\Views\seccion\editarseccion.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'C:\\xampp\\htdocs\\pos\\app\\Views\\seccion\\editarseccion.php', 7)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\seccion\\editarseccion.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('seccion/editarseccion', [], true)
+ 5 APPPATH\Controllers\Seccion.php(70): view('seccion/editarseccion', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Seccion->editar('1')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Seccion))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-06 00:35:10 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: seccion/editarseccion/1]
+in APPPATH\Views\seccion\editarseccion.php on line 7.
+ 1 APPPATH\Views\seccion\editarseccion.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'C:\\xampp\\htdocs\\pos\\app\\Views\\seccion\\editarseccion.php', 7)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\seccion\\editarseccion.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('seccion/editarseccion', [], true)
+ 5 APPPATH\Controllers\Seccion.php(70): view('seccion/editarseccion', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Seccion->editar('1')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Seccion))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-06 00:37:27 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: seccion/editarseccion/1]
+in APPPATH\Views\seccion\editarseccion.php on line 7.
+ 1 APPPATH\Views\seccion\editarseccion.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'C:\\xampp\\htdocs\\pos\\app\\Views\\seccion\\editarseccion.php', 7)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\seccion\\editarseccion.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('seccion/editarseccion', [], true)
+ 5 APPPATH\Controllers\Seccion.php(65): view('seccion/editarseccion', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Seccion->editar('1')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Seccion))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-06 00:38:13 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: seccion/editarseccion/1]
+in APPPATH\Views\seccion\editarseccion.php on line 7.
+ 1 APPPATH\Views\seccion\editarseccion.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'C:\\xampp\\htdocs\\pos\\app\\Views\\seccion\\editarseccion.php', 7)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\seccion\\editarseccion.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('seccion/editarseccion', [], true)
+ 5 APPPATH\Controllers\Seccion.php(65): view('seccion/editarseccion', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Seccion->editar('1')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Seccion))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-06 22:04:43 --> ErrorException: Undefined variable $dato
+[Method: GET, Route: bodega/modificarbodega]
+in APPPATH\Views\bodega\modificarbodega.php on line 43.
+ 1 APPPATH\Views\bodega\modificarbodega.php(43): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $dato', 'C:\\xampp\\htdocs\\pos\\app\\Views\\bodega\\modificarbodega.php', 43)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\bodega\\modificarbodega.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('bodega/modificarbodega', [], true)
+ 5 APPPATH\Controllers\Bodega.php(26): view('bodega/modificarbodega', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Bodega->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Bodega))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-06 22:06:21 --> ErrorException: Undefined variable $dato
+[Method: GET, Route: bodega/modificarbodega]
+in APPPATH\Views\bodega\modificarbodega.php on line 43.
+ 1 APPPATH\Views\bodega\modificarbodega.php(43): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $dato', 'C:\\xampp\\htdocs\\pos\\app\\Views\\bodega\\modificarbodega.php', 43)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\bodega\\modificarbodega.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('bodega/modificarbodega', [], true)
+ 5 APPPATH\Controllers\Bodega.php(26): view('bodega/modificarbodega', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Bodega->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Bodega))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-06 23:06:15 --> BadMethodCallException: Call to undefined method App\Models\IngresoModel::obtenerIngresos
+[Method: GET, Route: caja]
+in SYSTEMPATH\Model.php on line 932.
+ 1 APPPATH\Controllers\Caja.php(21): CodeIgniter\Model->__call('obtenerIngresos', [])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Caja->index()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Caja))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-06 23:06:49 --> BadMethodCallException: Call to undefined method App\Models\IngresoModel::obtenerIngresos
+[Method: GET, Route: caja]
+in SYSTEMPATH\Model.php on line 932.
+ 1 APPPATH\Controllers\Caja.php(21): CodeIgniter\Model->__call('obtenerIngresos', [])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Caja->index()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Caja))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-06 23:10:09 --> BadMethodCallException: Call to undefined method App\Models\IngresoModel::obtenerIngresos
+[Method: GET, Route: caja]
+in SYSTEMPATH\Model.php on line 932.
+ 1 APPPATH\Controllers\Caja.php(21): CodeIgniter\Model->__call('obtenerIngresos', [])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Caja->index()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Caja))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-06 23:23:06 --> ErrorException: Undefined variable $bodegas
+[Method: GET, Route: seccion/nuevaseccion]
+in APPPATH\Views\seccion\nuevaseccion.php on line 20.
+ 1 APPPATH\Views\seccion\nuevaseccion.php(20): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $bodegas', 'C:\\xampp\\htdocs\\pos\\app\\Views\\seccion\\nuevaseccion.php', 20)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\seccion\\nuevaseccion.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('seccion/nuevaseccion', [], true)
+ 5 APPPATH\Controllers\Seccion.php(43): view('seccion/nuevaseccion', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Seccion->nuevaseccion()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Seccion))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-06 23:23:34 --> ErrorException: Undefined variable $bodegas
+[Method: GET, Route: seccion/nuevaseccion]
+in APPPATH\Views\seccion\nuevaseccion.php on line 20.
+ 1 APPPATH\Views\seccion\nuevaseccion.php(20): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $bodegas', 'C:\\xampp\\htdocs\\pos\\app\\Views\\seccion\\nuevaseccion.php', 20)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\pos\\app\\Views\\seccion\\nuevaseccion.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('seccion/nuevaseccion', [], true)
+ 5 APPPATH\Controllers\Seccion.php(43): view('seccion/nuevaseccion', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Seccion->nuevaseccion()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Seccion))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-12-06 23:25:41 --> mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`proyectofinaldb`.`producto`, CONSTRAINT `fk_PRODUCTO_BODEGA1` FOREIGN KEY (`BODEGA_id_bodega`) REFERENCES `bodega` (`id_bodega`) ON DELETE NO ACTION ON UPDATE NO ACTION) in C:\xampp\htdocs\pos\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\xampp\htdocs\pos\system\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `pr...', 0)
+#1 C:\xampp\htdocs\pos\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pr...')
+#2 C:\xampp\htdocs\pos\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pr...')
+#3 C:\xampp\htdocs\pos\system\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pr...', Array, false)
+#4 C:\xampp\htdocs\pos\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\xampp\htdocs\pos\system\BaseModel.php(840): CodeIgniter\Model->doInsert(Array)
+#6 C:\xampp\htdocs\pos\system\Model.php(802): CodeIgniter\BaseModel->insert(Array, false)
+#7 C:\xampp\htdocs\pos\system\BaseModel.php(751): CodeIgniter\Model->insert(Array, false)
+#8 C:\xampp\htdocs\pos\app\Controllers\Producto.php(85): CodeIgniter\BaseModel->save(Array)
+#9 C:\xampp\htdocs\pos\system\CodeIgniter.php(933): App\Controllers\Producto->insertar()
+#10 C:\xampp\htdocs\pos\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Producto))
+#11 C:\xampp\htdocs\pos\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 C:\xampp\htdocs\pos\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#13 C:\xampp\htdocs\pos\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 C:\xampp\htdocs\pos\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 {main}
+CRITICAL - 2024-12-06 23:25:41 --> CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`proyectofinaldb`.`producto`, CONSTRAINT `fk_PRODUCTO_BODEGA1` FOREIGN KEY (`BODEGA_id_bodega`) REFERENCES `bodega` (`id_bodega`) ON DELETE NO ACTION ON UPDATE NO ACTION)
+[Method: POST, Route: producto/insertar]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `producto` (`pro_nombre`, `pro_precio`, `pro_cantidad`, `pro_stock`, `pro_descripcion`, `TIPO_PRODUCTO_id_tipo_producto`, `BODEGA_id_bodega`) VALUES (:pro_nombre:, :pro_precio:, :pro_cantidad:, :pro_stock:, :pro_descripcion:, :TIPO_PRODUCTO_id_tipo_producto:, :BODEGA_id_bodega:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(840): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(802): CodeIgniter\BaseModel->insert([...], false)
+ 5 SYSTEMPATH\BaseModel.php(751): CodeIgniter\Model->insert([...], false)
+ 6 APPPATH\Controllers\Producto.php(85): CodeIgniter\BaseModel->save([...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Producto->insertar()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Producto))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-06 23:25:41 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`proyectofinaldb`.`producto`, CONSTRAINT `fk_PRODUCTO_BODEGA1` FOREIGN KEY (`BODEGA_id_bodega`) REFERENCES `bodega` (`id_bodega`) ON DELETE NO ACTION ON UPDATE NO ACTION)
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `producto` (`pro_nombre`, `pro_precio`, `pro_cantidad`, `pro_stock`, `pro_descripcion`, `TIPO_PRODUCTO_id_tipo_producto`, `BODEGA_id_bodega`) VALUES (\'cafe\', \'1500\', \'2000\', \'0\', \'cafe en polvo\', \'3\', \'2\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `producto` (`pro_nombre`, `pro_precio`, `pro_cantidad`, `pro_stock`, `pro_descripcion`, `TIPO_PRODUCTO_id_tipo_producto`, `BODEGA_id_bodega`) VALUES (\'cafe\', \'1500\', \'2000\', \'0\', \'cafe en polvo\', \'3\', \'2\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `producto` (`pro_nombre`, `pro_precio`, `pro_cantidad`, `pro_stock`, `pro_descripcion`, `TIPO_PRODUCTO_id_tipo_producto`, `BODEGA_id_bodega`) VALUES (:pro_nombre:, :pro_precio:, :pro_cantidad:, :pro_stock:, :pro_descripcion:, :TIPO_PRODUCTO_id_tipo_producto:, :BODEGA_id_bodega:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(840): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(802): CodeIgniter\BaseModel->insert([...], false)
+ 7 SYSTEMPATH\BaseModel.php(751): CodeIgniter\Model->insert([...], false)
+ 8 APPPATH\Controllers\Producto.php(85): CodeIgniter\BaseModel->save([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Producto->insertar()
+10 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Producto))
+11 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-06 23:25:41 --> [Caused by] mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`proyectofinaldb`.`producto`, CONSTRAINT `fk_PRODUCTO_BODEGA1` FOREIGN KEY (`BODEGA_id_bodega`) REFERENCES `bodega` (`id_bodega`) ON DELETE NO ACTION ON UPDATE NO ACTION)
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `producto` (`pro_nombre`, `pro_precio`, `pro_cantidad`, `pro_stock`, `pro_descripcion`, `TIPO_PRODUCTO_id_tipo_producto`, `BODEGA_id_bodega`) VALUES (\'cafe\', \'1500\', \'2000\', \'0\', \'cafe en polvo\', \'3\', \'2\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `producto` (`pro_nombre`, `pro_precio`, `pro_cantidad`, `pro_stock`, `pro_descripcion`, `TIPO_PRODUCTO_id_tipo_producto`, `BODEGA_id_bodega`) VALUES (\'cafe\', \'1500\', \'2000\', \'0\', \'cafe en polvo\', \'3\', \'2\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `producto` (`pro_nombre`, `pro_precio`, `pro_cantidad`, `pro_stock`, `pro_descripcion`, `TIPO_PRODUCTO_id_tipo_producto`, `BODEGA_id_bodega`) VALUES (\'cafe\', \'1500\', \'2000\', \'0\', \'cafe en polvo\', \'3\', \'2\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `producto` (`pro_nombre`, `pro_precio`, `pro_cantidad`, `pro_stock`, `pro_descripcion`, `TIPO_PRODUCTO_id_tipo_producto`, `BODEGA_id_bodega`) VALUES (:pro_nombre:, :pro_precio:, :pro_cantidad:, :pro_stock:, :pro_descripcion:, :TIPO_PRODUCTO_id_tipo_producto:, :BODEGA_id_bodega:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(840): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(802): CodeIgniter\BaseModel->insert([...], false)
+ 8 SYSTEMPATH\BaseModel.php(751): CodeIgniter\Model->insert([...], false)
+ 9 APPPATH\Controllers\Producto.php(85): CodeIgniter\BaseModel->save([...])
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Producto->insertar()
+11 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Producto))
+12 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
