@@ -1,0 +1,26 @@
+# Entorno - contiene contraseñas
+.env
+
+# Librerías externas - se instalan con composer install
+vendor/
+
+# Archivos temporales del sistema
+writable/logs/
+writable/cache/
+writable/session/
+writable/uploads/
+writable/debugbar/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores de código
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# PHP
+*.log
